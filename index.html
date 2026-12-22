@@ -26,7 +26,7 @@ label span{display:block;padding:6px 12px;border-radius:6px;font-size:13px;line-
 label:hover span{color:var(--mid)}
 label input:checked+span{background:var(--raised);color:var(--fg)}
 label input:focus-visible+span{outline:2px solid var(--accent);outline-offset:-2px}
-textarea{flex:1;width:100%;min-height:320px;padding:32px;background:none;border:0;outline:0;resize:none;color:var(--fg);caret-color:var(--accent);font:400 48px/64px "HBIOS-SYS",monospace;font-synthesis:none;word-break:keep-all;overflow-wrap:anywhere}
+textarea{flex:1;width:100%;min-height:320px;padding:32px;background:none;border:0;outline:0;resize:none;color:var(--fg);caret-color:var(--accent);font:400 64px/80px "HBIOS-SYS",monospace;font-synthesis:none;word-break:keep-all;overflow-wrap:anywhere}
 textarea::placeholder{color:#62666d;opacity:1}
 ::selection{background:rgba(124,134,234,.4)}
 footer{color:var(--dim);font-size:12px}
@@ -49,11 +49,11 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius
     <label><input type="radio" name="s" value="400 italic"><span>Italic</span></label>
     <label><input type="radio" name="s" value="700 italic"><span>Bold Italic</span></label>
   </fieldset>
-  <textarea id="text" aria-label="테스트할 문구" placeholder="문구를 입력하세요" spellcheck="false">다람쥐 헌 쳇바퀴에 타고파
-The quick brown fox
+  <textarea id="text" aria-label="테스트할 문구" placeholder="문구를 입력하세요" spellcheck="false">범인은 이 안에 있다!
+Who is the murderer?
 0123456789</textarea>
 </main>
-<footer>원본 글꼴 © <a href="https://quiple.dev">이민서 (quiple)</a>, IBM EGA 8x14 © <a href="https://int10h.org">VileR</a>. Regular 외에는 수정본입니다. <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko">CC BY-SA 4.0</a>, <a href="OFL.txt">OFL 1.1</a></footer>
+<footer>원본 글꼴 © <a href="https://quiple.dev">이민서 (quiple)</a>, IBM EGA 8x14 © <a href="https://int10h.org">VileR</a>. 여섯 스타일 모두 수정본입니다. <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko">CC BY-SA 4.0</a>, <a href="OFL.txt">OFL 1.1</a></footer>
 <script>
 const text=document.getElementById('text'),styles=document.getElementById('styles');
 function apply(){
